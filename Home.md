@@ -8,6 +8,9 @@ WIP!
 
 ![image (12)](https://github.com/user-attachments/assets/38f0d877-bd7f-482f-bb63-912223b250e8)
 
+While you are trying around until the tetragon tracing policies catch and the STIX patterns match, 
+I extended the Stix visualizer to directly display the matches from Redis.
+I ll add functionality to the visualizer to make the development and fine-tuning of attack-patterns as user-friendly as possible.
 
-
+<img width="688" alt="Screenshot 2024-10-30 at 23 46 19" src="https://github.com/user-attachments/assets/de041e7a-950d-4aa4-a465-5b28a7672f33">
 
