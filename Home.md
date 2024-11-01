@@ -12,5 +12,15 @@ While you are trying around until the tetragon tracing policies catch and the ST
 I extended the Stix visualizer to directly display the matches from Redis.
 I ll add functionality to the visualizer to make the development and fine-tuning of attack-patterns as user-friendly as possible.
 
+There is a Makefile specifically for testing this:
+```
+make --makefile=Makefile_calibrate_kubehound calibrate
+```
+
 <img width="688" alt="Screenshot 2024-10-30 at 23 46 19" src="https://github.com/user-attachments/assets/de041e7a-950d-4aa4-a465-5b28a7672f33">
+
+And whenever you want to reset everything:
+```
+make --makefile=Makefile_calibrate_kubehound wipe
+```
 
