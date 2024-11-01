@@ -1,23 +1,13 @@
-Welcome to the honeycluster wiki!
+# Welcome to the honeycluster wiki!
 
-In order to try out if people will like the wiki, I will post here my thoughts on how to make {everything} more user-friendly (note from Oct 2024) and if people start co-editing, I ll take it as a sign that this wiki is appreciated.
+Working with honeyclusters comes in stages:
 
-Todo Thursday Oct 17: insert image here of high-level data-flow
+## Developing policies and detection patterns (aka 'tripwires')
 
-graph LR
-    subgraph "Honeycluster"
-        A[eBPF (Tetragon)] --> B(Vector)
-        C[Application Logs] --> B
-        D[Network HTTP Logs (Pixie)] --> B
-    end
-    subgraph "Kubernetes"
-        E[Kubernetes API] --> F(Kubehound) --> G(Vector)
-    end
-    B --> H(Redis)
-    G --> H
-    H --> I(Attack Tree Calculation)
-    I --> J(STIX Translation)
-    J --> K(MongoDB)
-    J --> L(JanusGraph)
-    K & L --> M(Jupyter Notebook)
+WIP!
+
+![image (12)](https://github.com/user-attachments/assets/38f0d877-bd7f-482f-bb63-912223b250e8)
+
+
+
 
