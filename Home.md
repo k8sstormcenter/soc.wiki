@@ -1,6 +1,11 @@
 # Welcome to the honeycluster wiki!
 
-Working with honeyclusters comes in stages:
+A honeycluster consists of the following components:
+- lightening (a utility to unleash controlled attack suites)
+- lightening-rod (an App that allows to calibrate the patterns and work with the observed signals)
+- honey-stack (internals such as log-forwarding, ebpf instrumentation, network and app telemetry collection, baseline/anomaly)
+
+Working with honeyclusters comes in stages
 
 ## Developing policies and detection patterns (aka 'tripwires')
 
