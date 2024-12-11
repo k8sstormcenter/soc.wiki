@@ -1,0 +1,18 @@
+# ADRs
+
+2024-12-11
+
+##1 Separation of attacks (stateless) from honey-stack
+There are two namespaces: 
+- one controls all ephemeral attack related deployments and must be wipeable
+- one controls all persistent elements and must have statemanagement principles implemented 
+
+##2 Persistent DB 
+MongoDB will be the persistent storage (with an independent separate collection for each of the following:
+- baseline decisions: logs
+
+##3 Schema for SDOs
+SDOs must contain all information to capture the uniqueness wrt to all k8s-attack moves
+
+##4 K8s attack moves
+A move is defined as one of the (around 29) possible plays and attacker can make to get from state A to state B on the cluster. This excludes application exploits.
