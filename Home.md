@@ -42,7 +42,6 @@ There is a Makefile specifically for testing this:
 make --makefile=Makefile_calibrate_kubehound calibrate
 ```
 
-<img width="688" alt="Screenshot 2024-10-30 at 23 46 19" src="https://github.com/user-attachments/assets/de041e7a-950d-4aa4-a465-5b28a7672f33">
 
 And whenever you want to reset everything:
 ```
