@@ -28,12 +28,10 @@ This will become the standard 'lightening'
 ![image (12)](https://github.com/user-attachments/assets/38f0d877-bd7f-482f-bb63-912223b250e8)
 
 While you are trying around until the tetragon tracing policies catch and the STIX patterns match, 
-I extended the Stix visualizer to directly display the matches from Redis.
-
-Currently, you can choose to either visualize a single detection (single `bundle`)
+I extended the Stix visualizer to directly display the matches from Redis. First, you need to load (a subset of all) logs into `raw-logs`, this is like a staging layer for messing with your detected raw data. Then you select those that are not `baseline` into `active-logs`. Any analysis will use the current patterns over the `active_logs`. Currently, you can choose to either visualize a single detection (single `bundle`) by using the `tetra_bundle` table, the first integer in the bundle-name reflects the `pattern` it matched:
 <img width="655" alt="Screenshot 2024-12-24 at 00 24 27" src="https://github.com/user-attachments/assets/ec9c6776-1596-45a7-bafd-19ce0059b949" />
 
-or all (deduplicated) matches for any 1 pattern in your entire `active` dataset.
+Or, you can ask to find ALL (deduplicated) matches for any single pattern in your entire `active` dataset. This allows, to write complex patterns (combining many IoCs into an `attack tree`) and find evidence of matches all across the tree.
 <img width="681" alt="Screenshot 2024-12-24 at 00 25 45" src="https://github.com/user-attachments/assets/af080b97-338c-4316-bfdd-b94cc94e68c4" />
 
 
