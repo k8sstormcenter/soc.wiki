@@ -18,3 +18,6 @@ SDOs must contain all information to capture the uniqueness wrt to all k8s-attac
 
 ## 4 K8s attack moves
 A move is defined as one of the (around 29) possible plays and attacker can make to get from state A to state B on the cluster. This excludes application exploits.
+
+## 5 Development UI for Redis
+I decided not to implement all dev actions into a UI, but recommend the user choose an off-the-shelf UI for redis to remove, edit, display keys and lists. I currently use both Redisinsights and DataGrip
