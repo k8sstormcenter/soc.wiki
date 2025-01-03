@@ -46,3 +46,17 @@ And whenever you want to reset everything:
 make --makefile=Makefile_calibrate_kubehound wipe
 ```
 
+### The different lists and keys in Redis 
+
+While developping and debugging, you ll need a lot of very specific actions on the data-sets you ve produced:
+
+- remove keys from the baseline 
+- start with a bunch of logs removed from the tetragon logs to bulk-create a new baseline 
+- add individual keys to the baseline 
+- remove/add sets of keys for processing
+
+The UI allows only bulk moves, i.e. assumes your tetragon/tracee policies are already working (somewhat at least). 
+So, when you are working on an individual policy, I prefer to directly manipulate the elements in Redis
+
+<img width="930" alt="Screenshot 2025-01-03 at 10 10 46" src="https://github.com/user-attachments/assets/05f4f07d-a51d-47c2-8a7f-1f9469c68226" />
+
