@@ -14,7 +14,7 @@ Desired outcome:
 ## 1 Getting started : create a Threat Model (or Threat Tree)
 
 ## 2 Choose a Tree Branch and create an Attack Model, Example: CE_UMH_CORE_PATTERN
-
+The following is based on https://kubehound.io/reference/attacks/CE_UMH_CORE_PATTERN/ and the sample implementation is hopefully so noisy and bad, that no one is going to get away with it IRL.
 ```mermaid
 flowchart TD
     A[Attacker Executes Shell Script in Container] --> B{Container Has Mounted /proc/sys/kernel or parent?};
