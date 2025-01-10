@@ -70,7 +70,7 @@ To simply upload all of them, use
 ### Process the logs
 In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. The drag-n-drop feature is currently not recommended.
 
-Now, press `Transform to STIX` and possible toggle the dropdowns:
+Now, press `Transform to STIX` and possibly toggle the dropdowns:
 
 <img width="546" alt="Screenshot 2025-01-10 at 14 09 14" src="https://github.com/user-attachments/assets/368f2c62-7195-451a-b8a3-cb59346045eb" />
 
