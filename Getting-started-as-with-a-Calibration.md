@@ -33,8 +33,11 @@ make --makefile=Makefile_calibrate_kubehound wipe
 ```
 
 ### Check Tetragon logs
-If you have dedup switched on and you are missing logs, or you suspect that your tracingpolicy is somehow not working, check the `tetragon` pod logs (both `stdout` for the policy logs as well as container-logs for tetragons behaviour)
+If you have dedup switched on and you are missing logs, or you suspect that your tracingpolicy is somehow not working, check the `tetragon` pod logs (both `stdout` for the policy logs as well as container-logs for tetragon's behaviour)
 
 ![Screenshot 2025-01-10 at 13 37 54](https://github.com/user-attachments/assets/f55d8954-a787-49a7-b30e-1d267a75909f)
 
+### Open the Stix-Viz (aka the UI)
+Port forward it from namespace `storm` and press the `Reload Tetragon Logs from Redis` button.
+<img width="381" alt="Screenshot 2025-01-10 at 13 46 25" src="https://github.com/user-attachments/assets/a0e3705c-4245-4893-b95b-67111d3621b2" />
 
