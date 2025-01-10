@@ -48,12 +48,13 @@ Choose the corresponding STIX 2.1 patterns, you can use the curls in this file f
 Once loaded, you can `edit` `add` or `delete` them in the UI, as well:
 
 <img width="1369" alt="Screenshot 2025-01-10 at 13 50 27" src="https://github.com/user-attachments/assets/86279311-948b-47c8-86b8-96325864c6fd" />
-For `EXPLOIT_HOST_READ_TRAVERSE` , which is very noisy we have the `LIKE` syntax to match on the kprobe arguments.
+
+For `EXPLOIT_HOST_READ_TRAVERSE`, which is very noisy we have the `LIKE` syntax to match on the kprobe arguments.
 ```
-"pattern": "[process:extensions.function_name MATCHES 'openat'  AND process:extensions.kprobe_arguments.string_arg LIKE '%kubernetes.io~projected%token%' ]"
+[process:extensions.function_name MATCHES 'openat'  AND process:extensions.kprobe_arguments.string_arg LIKE '%kubernetes.io~projected%token%' ]
 ```
 
-For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets that benign, so we choose to match the socket state (which may very well not work on your machine), see details in the comments of `~/traces/kubehound-verify/calibrationtraces/1-exploit-containerd-sock.yaml
+For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets that are benign, so we choose to match the socket state (which may very well not work on your machine), see details in the comments of `~/traces/kubehound-verify/calibrationtraces/1-exploit-containerd-sock.yaml
 ```
 [process:extensions.function_name MATCHES 'sys_connect' AND process:command_line MATCHES 'crictl' AND process.extensions.kprobe_arguments.sock_arg.state MATCHES '110' ]
 ```
