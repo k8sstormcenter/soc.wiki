@@ -64,6 +64,10 @@ For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets th
 
 In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. You can drag-n-drop the logs, too: Luck be with you :) 
 
+Now, press `Transform to STIX` and possible toggle the dropdowns:
+
+<img width="546" alt="Screenshot 2025-01-10 at 14 09 14" src="https://github.com/user-attachments/assets/368f2c62-7195-451a-b8a3-cb59346045eb" />
 
 
 
+<img width="1270" alt="Screenshot 2025-01-10 at 14 12 06" src="https://github.com/user-attachments/assets/a42a7514-6b79-42bd-9240-b84439d4e924" />
