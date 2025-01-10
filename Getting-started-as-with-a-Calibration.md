@@ -67,7 +67,8 @@ To simply upload all of them, use
 
 <img width="722" alt="Screenshot 2025-01-10 at 13 59 19" src="https://github.com/user-attachments/assets/63752a7b-6232-413a-84c2-3c510d9027bc" />
 
-In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. You can drag-n-drop the logs, too: Luck be with you :) 
+### Process the logs
+In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. The drag-n-drop feature is currently not recommended.
 
 Now, press `Transform to STIX` and possible toggle the dropdowns:
 
@@ -78,3 +79,10 @@ You can currently choose between 2 views (future: 4) : individually transformed 
 <img width="1270" alt="Screenshot 2025-01-10 at 14 12 06" src="https://github.com/user-attachments/assets/a42a7514-6b79-42bd-9240-b84439d4e924" />
 
 Above, we see that the pattern for `EXPLOIT_HOST_READ_TRAVERSE` is not sufficiently unique. It also gets picked by up the `EXPLOIT_HOST_READ` pattern. This may or may not be what you want. 
+
+You can click on all the visual elements to see the details.
+
+### Debug the processing
+In case, the above didnt work, you may want to inspect the logs of the `lighteningrod` pod and compare to the file `~/lightening-rod/manual.py` 
+![Screenshot 2025-01-10 at 14 24 36](https://github.com/user-attachments/assets/7483535b-490a-48dc-8e1c-a114cd17740e)
+
