@@ -76,4 +76,4 @@ Now, press `Transform to STIX` and possible toggle the dropdowns:
 You can currently choose between 2 views (future: 4) : individually transformed matches OR all transformed matches for one pattern. (additionally planned are: all matches on one attack-tree, all matches within a given time-span)
 
 <img width="1270" alt="Screenshot 2025-01-10 at 14 12 06" src="https://github.com/user-attachments/assets/a42a7514-6b79-42bd-9240-b84439d4e924" />
-Above, we see that the pattern for `EXPLOIT_HOST_READ_TRAVERSE` is not sufficiently unique. It also gets picked by up the ``EXPLOIT_HOST_READ` pattern. This may or may not be what you want. 
+Above, we see that the pattern for `EXPLOIT_HOST_READ_TRAVERSE` is not sufficiently unique. It also gets picked by up the `EXPLOIT_HOST_READ` pattern. This may or may not be what you want. 
