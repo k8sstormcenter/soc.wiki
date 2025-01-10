@@ -86,3 +86,4 @@ You can click on all the visual elements to see the details.
 In case, the above didnt work, you may want to inspect the logs of the `lighteningrod` pod and compare to the file `~/lightening-rod/manual.py` 
 ![Screenshot 2025-01-10 at 14 24 36](https://github.com/user-attachments/assets/7483535b-490a-48dc-8e1c-a114cd17740e)
 
+These errors are often related to patterns that match only one but not all of the conditions in an `AND` 
