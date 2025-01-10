@@ -62,6 +62,8 @@ For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets th
 
 <img width="722" alt="Screenshot 2025-01-10 at 13 59 19" src="https://github.com/user-attachments/assets/63752a7b-6232-413a-84c2-3c510d9027bc" />
 
-In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. 
+In the UI, now press `Select All for Processing` and on the right of the two-column pane, the logs will appear. If you intend to look at the details of the logs, while this UI is unfinished, you may want to select `50` in the drop-down. You can drag-n-drop the logs, too: Luck be with you :) 
+
+
 
 
