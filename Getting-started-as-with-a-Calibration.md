@@ -54,9 +54,11 @@ For `EXPLOIT_HOST_READ_TRAVERSE`, which is very noisy we have the `LIKE` syntax 
 [process:extensions.function_name MATCHES 'openat'  AND process:extensions.kprobe_arguments.string_arg LIKE '%kubernetes.io~projected%token%' ]
 ```
 
-For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets that are benign, so we choose to match the socket state (which may very well not work on your machine), see details in the comments of `~/traces/kubehound-verify/calibrationtraces/1-exploit-containerd-sock.yaml
+For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets that are benign, so we choose to match the socket state (which may very well not work on your machine), see details in the comments of `~/traces/kubehound-verify/calibrationtraces/1-exploit-containerd-sock.yaml`
+
 ```
 [process:extensions.function_name MATCHES 'sys_connect' AND process:command_line MATCHES 'crictl' AND process.extensions.kprobe_arguments.sock_arg.state MATCHES '110' ]
 ```
 
+![Screenshot 2025-01-10 at 13 58 46 (2)](https://github.com/user-attachments/assets/8d42d8fb-2b0a-42ee-b852-af84f9dbce90)
 
