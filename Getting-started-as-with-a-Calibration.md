@@ -38,6 +38,24 @@ If you have dedup switched on and you are missing logs, or you suspect that your
 ![Screenshot 2025-01-10 at 13 37 54](https://github.com/user-attachments/assets/f55d8954-a787-49a7-b30e-1d267a75909f)
 
 ### Open the Stix-Viz (aka the UI)
-Port forward it from namespace `storm` and press the `Reload Tetragon Logs from Redis` button.
+Port forward it from namespace `storm` and press the `Reload Tetragon Logs into Redis` button.
 <img width="381" alt="Screenshot 2025-01-10 at 13 46 25" src="https://github.com/user-attachments/assets/a0e3705c-4245-4893-b95b-67111d3621b2" />
+
+### Load Patterns into the UI
+Choose the corresponding STIX 2.1 patterns, you can use the curls in this file for inspiration:
+<img width="1173" alt="Screenshot 2025-01-10 at 13 48 33" src="https://github.com/user-attachments/assets/0d44ea19-b811-4133-a7bf-f8d774aa92fa" />
+
+Once loaded, you can `edit` `add` or `delete` them in the UI, as well:
+
+<img width="1369" alt="Screenshot 2025-01-10 at 13 50 27" src="https://github.com/user-attachments/assets/86279311-948b-47c8-86b8-96325864c6fd" />
+For `EXPLOIT_HOST_READ_TRAVERSE` , which is very noisy we have the `LIKE` syntax to match on the kprobe arguments.
+```
+"pattern": "[process:extensions.function_name MATCHES 'openat'  AND process:extensions.kprobe_arguments.string_arg LIKE '%kubernetes.io~projected%token%' ]"
+```
+
+For `EXPLOIT_CONTAINERD_SOCK` , we need to exclude lots of containerd-sockets that benign, so we choose to match the socket state (which may very well not work on your machine), see details in the comments of `~/traces/kubehound-verify/calibrationtraces/1-exploit-containerd-sock.yaml
+```
+[process:extensions.function_name MATCHES 'sys_connect' AND process:command_line MATCHES 'crictl' AND process.extensions.kprobe_arguments.sock_arg.state MATCHES '110' ]
+```
+
 
