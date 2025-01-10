@@ -42,7 +42,7 @@ Port forward it from namespace `storm` and press the `Reload Tetragon Logs into 
 <img width="381" alt="Screenshot 2025-01-10 at 13 46 25" src="https://github.com/user-attachments/assets/a0e3705c-4245-4893-b95b-67111d3621b2" />
 
 ### Load Patterns into the UI
-Choose the corresponding STIX 2.1 patterns, you can use the curls in this file for inspiration:
+Choose the corresponding STIX 2.1 patterns, you can use the curls in this file for inspiration and/or read the grammar at https://github.com/oasis-open/cti-stix2-json-schemas/blob/master/pattern_grammar/STIXPattern.g4 
 <img width="1173" alt="Screenshot 2025-01-10 at 13 48 33" src="https://github.com/user-attachments/assets/0d44ea19-b811-4133-a7bf-f8d774aa92fa" />
 
 Once loaded, you can `edit` `add` or `delete` them in the UI, as well:
