@@ -37,6 +37,12 @@ You can start by port-forwarding the lightening-rod and then uploading these sam
 ```
 Modify to taste.
 
-##
+## Transform into STIX and visualize
+`Reload Tetragon Logs into Redis` for above config that should be about 1Mb of logs now.
+Then `Select All for Processing`
+and `Transform to STIX`
 
+Here, you can now see how your pattern is interpreted: This is the sample pattern `3 CE_PRIV_MOUNT` :
+
+<img width="1418" alt="Screenshot 2025-01-19 at 21 53 27" src="https://github.com/user-attachments/assets/cd0d8e2f-d167-47ef-9ba7-78f44cb94c27" />
 
