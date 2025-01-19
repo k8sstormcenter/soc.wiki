@@ -42,7 +42,8 @@ Modify to taste.
 Then `Select All for Processing`
 and `Transform to STIX`
 
-Here, you can now see how your pattern is interpreted: This is the sample pattern `3 CE_PRIV_MOUNT` :
+Here, you can now see how your pattern is interpreted: This is the sample pattern `3 CE_PRIV_MOUNT` , this one only collect indicators of `mounting` , checking if you get something similar . If not, the patterns might need to be adapted (or see the `Getting Started: Calibration` page for further debugging)
 
 <img width="1418" alt="Screenshot 2025-01-19 at 21 53 27" src="https://github.com/user-attachments/assets/cd0d8e2f-d167-47ef-9ba7-78f44cb94c27" />
 
+# Build a ThreatModel
