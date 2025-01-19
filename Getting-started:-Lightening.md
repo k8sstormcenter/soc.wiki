@@ -28,5 +28,15 @@ make lightening-off
 
 ## Download report 
 WIP: lightening-pod should create a report that is persistent, currently you have to read the logs
+![Screenshot 2025-01-19 at 21 35 20](https://github.com/user-attachments/assets/b54b99a1-7fe1-4693-b3fa-d31221877165)
+
+## Add Patterns
+You can start by port-forwarding the lightening-rod and then uploading these sample patterns
+```
+./lightening-rod/testpost.sh
+```
+Modify to taste.
+
+##
 
 
