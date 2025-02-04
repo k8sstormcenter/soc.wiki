@@ -21,3 +21,6 @@ A move is defined as one of the (around 29) possible plays and attacker can make
 
 ## 5 Development UI for Redis
 I decided not to implement all dev actions into a UI, but recommend the user choose an off-the-shelf UI for redis to remove, edit, display keys and lists. I currently use both Redisinsights and DataGrip
+
+## 6 Anomaly Profiling
+Using DRY, we ll reuse Kubescapes anomaly profiling rather than implementing a new one. Raise PR and contribute if necessary. Local fork in this org exists for experimentation
