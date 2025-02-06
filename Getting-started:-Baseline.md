@@ -18,3 +18,19 @@ We are using `Harbor` as a sample-application via `make sample-app`, adapt to Yo
 
 In the following example, note that most namespaces are excluded from the `kubescape` scanning, which in a real `lightening attack` you might want to include for maximal attack-path testing.
 
+### Port-forward
+Redis, StixViz, Lightening-rod and Headlamp (you need to generate a Token)
+
+### Check the profiles
+
+
+## Launch lightening
+Make sure the check.sh script does what you want it to , then
+```make lightening```
+and wait for all logs to stop accumulating, then `make lightening-off`
+
+You will now see the `Unexpected events`
+<img width="834" alt="Screenshot 2025-02-06 at 22 52 33" src="https://github.com/user-attachments/assets/c2a58f0e-6705-4f9a-bc17-a55882f643bb" />
+and at the same time, the `kprobes`:
+
+<img width="741" alt="Screenshot 2025-02-06 at 22 54 09" src="https://github.com/user-attachments/assets/12b9062d-2729-4959-b7d6-0e0bb16f8331" />
