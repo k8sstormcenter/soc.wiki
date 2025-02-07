@@ -6,6 +6,8 @@ This page is about mapping the following 4 Kubernetes sec-o11s-tools into one co
 This is by no means a definitive choice
 
 ## Tetragon (kprobes)
+What they contain (in the context of the k8sstormcenter): processes and sys_calls that (will be) specifically written to detect 1 (or more) of the 27 kubehound edges.
+They are deduplicated so the time-stamps must be either ignored or the `dedup` must be switched off.
 
 Example file:
 ```
