@@ -186,103 +186,34 @@ Example file:
 
 
 
-###Data Model
 
-| **Field (Kprobe)** | **Target Field (STIX)** |  **Description**                                           |
-|------------------------|-------------------------|-----------------------------------------------------------|
-| dedup                 | -                       |  Not mapped. Useful for internal tracking but not in STIX |
-| md5_hash              | -                       |  Not mapped. Useful for internal tracking but not in STIX  |
-| node_name             | observed-data:extensions.node_info.node_name | Node where event occurred. |
-| process_kprobe.action  | -                     |  Not mapped. Kprobe specific metadata.                    |
-| process_kprobe.args   | process:extensions.kprobe_arguments      | Arguments to the kprobe function.                        |
-| process_kprobe.function_name | process:extensions.function_name   | Name of the function to which kprobe was attached.        |
-| process_kprobe.parent.arguments | process:command_line      | Command line arguments of the parent process.            |
-| process_kprobe.parent.auid | -                       |  Not mapped. Linux audit user ID.                         |
-| process_kprobe.parent.binary | process:command_line      | Binary executed by the parent process.                    |
-| process_kprobe.parent.cwd | process:cwd              | Current working directory of the parent process.         |
-| process_kprobe.parent.docker | process:extensions.docker         | Docker container ID associated with the parent process.  |
-| process_kprobe.parent.exec_id | process:id                 | Unique identifier for the parent process execution.      |
-| process_kprobe.parent.flags | process:extensions.flags          | Flags associated with the parent process execution.      |
-| process_kprobe.parent.in_init_tree | -                       |  Not mapped. Indicates whether parent is in the initial process tree. |
-| process_kprobe.parent.parent_exec_id | -                       |  Not mapped. Exec ID of parent process's parent.          |
-| process_kprobe.parent.pid | process:pid               | Process ID of the parent process.                        |
-| process_kprobe.parent.pod.container.id | process:extensions.container_id  | Container ID where the parent process is running.        |
-| process_kprobe.parent.pod.container.image.id | -                 |  Not mapped. Container image ID.                        |
-| process_kprobe.parent.pod.container.image.name | process:extensions.image    | Container image name.                                      |
-| process_kprobe.parent.pod.container.name | process:extensions.containerName | Container name where parent process is running.       |
-| process_kprobe.parent.pod.container.start_time | -               |  Not mapped. Container start time.                       |
-| process_kprobe.parent.pod.name | process:extensions.pod_name       | Pod name where parent process is running.                |
-| process_kprobe.parent.pod.namespace | process:extensions.namespace    | Kubernetes namespace where parent process is running.    |
-| process_kprobe.parent.pod.pod_labels | -                       |  Not mapped. K8s pod labels.                             |
-| process_kprobe.parent.pod.workload | -                       |  Not mapped. K8s workload name.                          |
-| process_kprobe.parent.pod.workload_kind | -                       |  Not mapped. K8s workload kind.                         |
-| process_kprobe.parent.start_time | process:created           | Parent process creation time.                            |
-| process_kprobe.parent.tid | -                       |  Not mapped. Linux thread ID.                             |
-| process_kprobe.parent.uid | -                       |  Not mapped. Linux user ID.                              |
-| process_kprobe.policy_name | -                       |  Not mapped. Policy triggering the kprobe event.         | 
-| process_kprobe.process.arguments | process:command_line      | Command line arguments of the process.                    |
-| process_kprobe.process.auid | -                       |  Not mapped. Linux audit user ID.                         |
-| process_kprobe.process.binary | process:command_line      | Binary executed by the process.                           |
-| process_kprobe.process.cwd | process:cwd              | Current working directory of the process.                |
-| process_kprobe.process.docker | process:extensions.docker         | Docker container ID associated with the process.         |
-| process_kprobe.process.exec_id | process:id                 | Unique identifier for the process execution.             |
-| process_kprobe.process.flags | process:extensions.flags          | Flags associated with the process execution.             |
-| process_kprobe.process.in_init_tree | -                       |  Not mapped. Indicates whether process is in the initial process tree. |
-| process_kprobe.process.parent_exec_id | -                       | Not mapped. Exec ID of the parent process                |
-| process_kprobe.process.pid | process:pid               | Process ID of the process.                               |
-| process_kprobe.process.pod.container.id | process:extensions.container_id | Container ID where the process is running          |
-| process_kprobe.process.pod.container.image.id | -                 |  Not mapped. Container image ID.                        |
-| process_kprobe.process.pod.container.image.name | process:extensions.image | Container image name.                                    |
-| process_kprobe.process.pod.container.name | process:extensions.containerName | Container name where process is running.             |
-| process_kprobe.process.pod.container.start_time | -               |  Not mapped. Container start time.                       |
-| process_kprobe.process.pod.name | process:extensions.pod_name       | Pod name where process is running.                       |
-| process_kprobe.process.pod.namespace | process:extensions.namespace    | Kubernetes namespace where process is running.            |
-| process_kprobe.process.pod.pod_labels | -                       |  Not mapped. K8s pod labels.                             |
-| process_kprobe.process.pod.workload | -                       |  Not mapped. K8s workload name.                          |
-| process_kprobe.process.pod.workload_kind | -                       |  Not mapped. K8s workload kind.                         |
-| process_kprobe.process.refcnt | -                       |  Not mapped. Reference count of the process.             |
-| process_kprobe.process.start_time | process:created          | Process creation time.                                   |
-| process_kprobe.process.tid | -                       |  Not mapped. Linux thread ID.                             |
-| process_kprobe.process.uid | -                       |  Not mapped. Linux user ID.                              |
-| process_kprobe.return_action | -                       |  Not mapped. Kprobe specific metadata.                    |
-| time                   | observed-data:created             | Event occurrence time.                                    |
+### Mapping Table
 
-| **Field (KubeScapeAlert)** | **Target Field (STIX)** |  **Description**                |
-|------------------------|-------------------------|-----------------------------------|
-| BaseRuntimeMetadata.alertName | observed-data:extension.alert_name | Name of the alert triggered. |
-| BaseRuntimeMetadata.arguments | observed-data:extension.arguments | Arguments related to the alert. |
-| BaseRuntimeMetadata.infectedPID | -                       |  Not mapped. PID of the process that triggered the alert. |
-| BaseRuntimeMetadata.severity | process:extension.severity     | Severity of the alert.         |
-| BaseRuntimeMetadata.timestamp | -                       |  Not mapped. Time when the alert was triggered.  |
-| BaseRuntimeMetadata.trace | -                       |  Not mapped. Trace information for the alert.     |
-| CloudMetadata.*        | -                       |  Not mapped. Can be used for enriching STIX objects with cloud context. |
-| RuleID                 | observed-data:extension.rule_id   | ID of the rule that triggered the alert. |
-| RuntimeK8sDetails.clusterName | -                       |  Not mapped. K8s cluster name.  |
-| RuntimeK8sDetails.containerID | process:extensions.container_id  | ID of the container where the process is running. |
-| RuntimeK8sDetails.containerName | process:extensions.containerName | Name of the container where the process is running. |
-| RuntimeK8sDetails.hostNetwork | -                       |  Not mapped. Indicates if container uses host networking. |
-| RuntimeK8sDetails.image | process:extensions.image        | Container image name.             |
-| RuntimeK8sDetails.imageDigest | process:extensions.image_digest | Container image digest.        |
-| RuntimeK8sDetails.namespace | process:extensions.namespace    | Kubernetes namespace.             |
-| RuntimeK8sDetails.podName | process:extensions.pod_name      | Pod name.                         |
-| RuntimeK8sDetails.podNamespace | process:extensions..namespace  | Kubernetes namespace of the pod. |
-| RuntimeK8sDetails.workloadKind | -                       |  Not mapped. Kubernetes workload kind. |
-| RuntimeK8sDetails.workloadName | -                       | Not mapped. Kubernetes workload name. |
-| RuntimeProcessDetails.containerID | process:extensions.container_id | Duplicate of RuntimeK8sDetails.containerID  |
-| RuntimeProcessDetails.processTree.cmdline | process:command_line | Command line of the process.   |
-| RuntimeProcessDetails.processTree.comm | -                       |  Not mapped. Short process name. |
-| RuntimeProcessDetails.processTree.cwd | process:cwd              | Current working directory.     |
-| RuntimeProcessDetails.processTree.gid | -                       |  Not mapped. Process group ID.  |
-| RuntimeProcessDetails.processTree.path | process:image_ref         | Path to process binary. You can add a File object to reference it. |
-| RuntimeProcessDetails.processTree.pcomm | -                       |  Not mapped. Parent process name. |
-| RuntimeProcessDetails.processTree.pid | process:pid                | Process ID.                     |
-| RuntimeProcessDetails.processTree.ppid | -                       | Not mapped. Parent process ID. |
-| RuntimeProcessDetails.processTree.startTime | process:created           | Process start time.              |
-| RuntimeProcessDetails.processTree.uid | -                       |  Not mapped. Process user ID.  |
-| RuntimeProcessDetails.uniqueID | -                       |  Not mapped. Internal unique identifier. |
-| event.k8s.*          | -                       | Not mapped. K8s event data. Can be useful for creating related Kubernetes objects. |
-| event.runtime.*       | -                       | Not mapped. Container runtime event data. Can be useful for creating related container objects. |
-| level                 | -                       | Not mapped. Log level.             |
-| message                | -                       |  Not mapped. Log message.           |
-| msg                   | -                       |  Not mapped. Short log message.      |
-| time                   | observed-data:created             | Event occurrence time.              |
+describes how Tetragon and Kubescape event fields are mapped to STIX 2.1 objects in the `transform_kprobe_to_stix` and `transform_kubescape_to_stix` functions.
+
+| STIX Field                                   | Tetragon Field                                   | Kubescape Field                                        | Notes                                                                                                                         |
+| :------------------------------------------- | :----------------------------------------------- | :----------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------- |
+| `type: process`                             | (Implied by `process_kprobe` or `process_exec`) | (Implied by structure)                                | Used for both parent and child processes.                                                                                   |
+| `process.id`                                | `parent.exec_id` / `process.exec_id`              | (Generated UUID)                                      | Uses `create_process_stix_id` to derive ID from `exec_id`. Kubescape lacks a direct equivalent, so a UUID is generated.  |
+| `process.pid`                               | `parent.pid` / `process.pid`                    | `RuntimeProcessDetails.processTree.pid` / `.ppid`       |                                                                                                                              |
+| `process.command_line`                      | `parent.binary` + `parent.arguments` / `process.binary` + `process.arguments` | `RuntimeProcessDetails.processTree.pcomm` / `.cmdline` | Concatenates binary and arguments. Kubescape uses `pcomm` for parent, `cmdline` for the current process.                    |
+| `process.cwd`                              | `parent.cwd` / `process.cwd`                     | `RuntimeProcessDetails.processTree.cwd`                |                                                                                                                              |
+| `process.created_time`                     | `parent.start_time` / `process.start_time`, `time` | `BaseRuntimeMetadata.timestamp`                        | Defaults to current time if not available in the log.                                                                     |
+| `process.parent_ref`                       | (Calculated from `parent.exec_id`)               | `RuntimeProcessDetails.processTree.ppid`                | Created for child process, referencing parent's STIX ID. Kubescape provides the raw `ppid` value, not a STIX reference.   |
+| `process.extensions.flags`                | `process.flags`                                  | `message`                                              | Kubescape uses the top-level `message` for flags.                                                                         |
+| `process.extensions.docker`               | `process.docker`                                 | `RuntimeK8sDetails.image`                             | Represents the Docker image.                                                                                             |
+| `process.extensions.container_id`          | `process.pod.container.id`                       | `RuntimeK8sDetails.containerID`                       |                                                                                                                              |
+| `process.extensions.pod_name`              | `process.pod.name`                              | `RuntimeK8sDetails.podName`                            |                                                                                                                              |
+| `process.extensions.namespace`             | `process.pod.namespace`                          | `RuntimeK8sDetails.namespace`                          |                                                                                                                              |
+| `process.extensions.function_name`        | `log.function_name`                              | `RuleID`                                               | Kubescape maps `RuleID` to function\_name.                                                                       |
+| `process.extensions.kprobe_arguments`         | `log.args` (flattened)                           | `BaseRuntimeMetadata.arguments`                        |                                                                                                                              |
+| `type: observed-data`                       | (Generated)                                      | (Generated)                                              | Links to processes.                                                                                                       |
+| `observed-data.created`, `.modified`, `.first_observed`, `.last_observed` | `log.time`                                     | `log.time`, `BaseRuntimeMetadata.timestamp`            | Uses log timestamp or falls back to current time.                                                                           |
+| `observed-data.number_observed`           | 1                                                 | 1                                                       |                                                                                                                              |
+| `observed-data.object_refs`               | \[`process.id`, `parent_process_object["id"]`]      | \[`process.id`, `parent_process_object["id"]`]           | References related processes.                                                                                              |
+| `observed-data.extensions.alert_name`       | `log.policy_name`                                | `BaseRuntimeMetadata.alertName`                         |                                                                                                                              |
+| `observed-data.extensions.arguments`       |                                                  | `BaseRuntimeMetadata.arguments`                        |                                                                                                                              |
+| `observed-data.extensions.rule_id`          |                                                  | `log.RuleID`                                            |                                                                                                                              |
+| `observed-data.extensions.node_info`        | `node_name`                                      | `CloudMetadata.instance_id`                            |                                                                                                                              |
+| `observed-data.extensions.children`          |                                                  |`RuntimeProcessDetails.processTree.children`           |                                                                                                                              |
+
