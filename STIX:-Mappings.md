@@ -354,6 +354,110 @@ or
 }
 ```
 
+```
+{
+    "args": [
+        {
+            "name": "path",
+            "type": "const char *",
+            "value": "/run/cilium/state/2323_next/bpf_lxc.o"
+        },
+        {
+            "name": "triggeredBy",
+            "type": "unknown",
+            "value": {
+                "args": [
+                    {
+                        "name": "pathname",
+                        "type": "const char*",
+                        "value": "/run/cilium/state/2323_next/bpf_lxc.o"
+                    },
+                    {
+                        "name": "bytes",
+                        "type": "bytes",
+                        "value": "f0VMRgIBAQAAAAAAAAAAAAEA9wABAAAAAAAAAAAAAAA="
+                    },
+                    {
+                        "name": "dev",
+                        "type": "dev_t",
+                        "value": 25
+                    },
+                    {
+                        "name": "inode",
+                        "type": "unsigned long",
+                        "value": 172110
+                    }
+                ],
+                "id": 727,
+                "name": "magic_write",
+                "returnValue": 32768
+            }
+        }
+    ],
+    "argsNum": 2,
+    "cgroupId": 6973,
+    "container": {
+        "id": "1dde675a19179b5a6047652a7ae24ae447b4ad0b86663e046faf296ddd9263a2",
+        "image": "asia.gcr.io/gke-release-staging/cilium/cilium:v1.15.6-gke1.31-gke.6@sha256:c0183d4ac380a84f28d7ccce3b4c00f6f1141fd95fa8b3239ecfa0e01a0d4eb4",
+        "imageDigest": "sha256:c0183d4ac380a84f28d7ccce3b4c00f6f1141fd95fa8b3239ecfa0e01a0d4eb4",
+        "name": "cilium-agent"
+    },
+    "containerId": "1dde675a19179b5a6047652a7ae24ae447b4ad0b86663e046faf296ddd9263a2",
+    "contextFlags": {
+        "containerStarted": true,
+        "isCompat": false
+    },
+    "eventId": "6029",
+    "eventName": "dropped_executable",
+    "executable": {
+        "path": ""
+    },
+    "hostName": "gke-k8s-caas-00",
+    "hostParentProcessId": 2083,
+    "hostProcessId": 2750,
+    "hostThreadId": 2814,
+    "kubernetes": {
+        "podName": "anetd-gnrst",
+        "podNamespace": "kube-system",
+        "podUID": "b30cb620-df54-43a9-80c9-9cc3b8913230"
+    },
+    "matchedPolicies": [
+        "default-policy"
+    ],
+    "metadata": {
+        "Description": "An Executable file was dropped in the system during runtime. Container images are usually built with all binaries needed inside. A dropped binary may indicate that an adversary infiltrated your container.",
+        "Properties": {
+            "Category": "defense-evasion",
+            "Kubernetes_Technique": "",
+            "Severity": 2,
+            "Technique": "Masquerading",
+            "external_id": "T1036",
+            "id": "attack-pattern--42e8de7b-37b2-4258-905a-6897815e58e0",
+            "signatureID": "TRC-1022",
+            "signatureName": "New executable dropped"
+        },
+        "Tags": null,
+        "Version": "1"
+    },
+    "mountNamespace": 4026532273,
+    "parentEntityId": 3593168988,
+    "parentProcessId": 0,
+    "pidNamespace": 4026532276,
+    "processEntityId": 3940768758,
+    "processId": 1,
+    "processName": "cilium-agent",
+    "processorId": 1,
+    "returnValue": 32768,
+    "stackAddresses": null,
+    "syscall": "write",
+    "threadEntityId": 2292666145,
+    "threadId": 14,
+    "threadStartTime": -351867690403810,
+    "timestamp": 11188464091239,
+    "userId": 0
+}
+```
+
 
 ### Mapping Table
 
