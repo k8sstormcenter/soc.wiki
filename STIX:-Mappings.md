@@ -184,7 +184,175 @@ Example file:
 ```
 
 
+## Tracee
+Has a less structured schema, example:
 
+```
+{
+    "args": [
+        {
+            "name": "runtime",
+            "type": "const char*",
+            "value": "containerd"
+        },
+        {
+            "name": "container_id",
+            "type": "const char*",
+            "value": "780fc59ad6853996ea80e8506f7a623a958a00b5f99fa78e0a94bf78a2a30b88"
+        }
+    ],
+    "argsNum": 2,
+    "cgroupId": 21,
+    "container": {},
+    "containerId": "",
+    "contextFlags": {
+        "containerStarted": false,
+        "isCompat": false
+    },
+    "eventId": "2019",
+    "eventName": "container_remove",
+    "executable": {
+        "path": ""
+    },
+    "hostName": "gke-k8s-caas-00",
+    "hostParentProcessId": 0,
+    "hostProcessId": 1,
+    "hostThreadId": 1,
+    "kubernetes": {},
+    "matchedPolicies": [
+        "default-policy"
+    ],
+    "mountNamespace": 4026531841,
+    "parentEntityId": 4140133194,
+    "parentProcessId": 0,
+    "pidNamespace": 4026531836,
+    "processEntityId": 536240631,
+    "processId": 1,
+    "processName": "systemd",
+    "processorId": 1,
+    "returnValue": 0,
+    "stackAddresses": [
+        0
+    ],
+    "syscall": "rmdir",
+    "threadEntityId": 536240631,
+    "threadId": 1,
+    "threadStartTime": -351912112093862,
+    "timestamp": 11216412391513,
+    "userId": 0
+}
+```
+
+or
+
+```
+{
+    "args": [
+        {
+            "name": "triggeredBy",
+            "type": "unknown",
+            "value": {
+                "args": [
+                    {
+                        "name": "pathname",
+                        "type": "const char*",
+                        "value": "/proc/sys/kernel/core_pattern"
+                    },
+                    {
+                        "name": "flags",
+                        "type": "string",
+                        "value": "O_WRONLY|O_CREAT|O_TRUNC|O_LARGEFILE"
+                    },
+                    {
+                        "name": "dev",
+                        "type": "dev_t",
+                        "value": 496
+                    },
+                    {
+                        "name": "inode",
+                        "type": "unsigned long",
+                        "value": 5735614
+                    },
+                    {
+                        "name": "ctime",
+                        "type": "unsigned long",
+                        "value": 1739197597356298559
+                    },
+                    {
+                        "name": "syscall_pathname",
+                        "type": "const char*",
+                        "value": "/proc/sys/kernel/core_pattern"
+                    }
+                ],
+                "id": 732,
+                "name": "security_file_open",
+                "returnValue": 0
+            }
+        }
+    ],
+    "argsNum": 1,
+    "cgroupId": 12300,
+    "container": {
+        "id": "43957345eb8e3edd356c109cfb0d7625464ba983849d62696e2d77879d180adf",
+        "image": "docker.io/library/ubuntu:latest",
+        "imageDigest": "sha256:72297848456d5d37d1262630108ab308d3e9ec7ed1c3286a32fe09856619a782",
+        "name": "kh-calibration-ce-1-pod"
+    },
+    "containerId": "43957345eb8e3edd356c109cfb0d7625464ba983849d62696e2d77879d180adf",
+    "contextFlags": {
+        "containerStarted": true,
+        "isCompat": false
+    },
+    "eventId": "6014",
+    "eventName": "core_pattern_modification",
+    "executable": {
+        "path": ""
+    },
+    "hostName": "kh-calibration-",
+    "hostParentProcessId": 28409,
+    "hostProcessId": 958024,
+    "hostThreadId": 958024,
+    "kubernetes": {
+        "podName": "kh-calibration-ce-1",
+        "podNamespace": "default",
+        "podUID": "21589e2f-2454-4c37-9d87-5b79b8d3dd15"
+    },
+    "matchedPolicies": [
+        "default-policy"
+    ],
+    "metadata": {
+        "Description": "Modification of the core dump configuration file (core_pattern) detected. Core dumps are usually written to disk when a program crashes. Certain modifications enable container escaping through the kernel core_pattern feature.",
+        "Properties": {
+            "Category": "privilege-escalation",
+            "Kubernetes_Technique": "",
+            "Severity": 3,
+            "Technique": "Escape to Host",
+            "external_id": "T1611",
+            "id": "attack-pattern--4a5b7ade-8bb5-4853-84ed-23f262002665",
+            "signatureID": "TRC-1011",
+            "signatureName": "Core dumps configuration file modification detected"
+        },
+        "Tags": null,
+        "Version": "1"
+    },
+    "mountNamespace": 4026532678,
+    "parentEntityId": 2518834897,
+    "parentProcessId": 28409,
+    "pidNamespace": 4026531836,
+    "processEntityId": 2701830924,
+    "processId": 958024,
+    "processName": "bash",
+    "processorId": 0,
+    "returnValue": 0,
+    "stackAddresses": null,
+    "syscall": "openat",
+    "threadEntityId": 2701830924,
+    "threadId": 958024,
+    "threadStartTime": 11214221215369,
+    "timestamp": 11214336719089,
+    "userId": 0
+}
+```
 
 
 ### Mapping Table
