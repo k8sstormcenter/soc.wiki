@@ -24,3 +24,6 @@ I decided not to implement all dev actions into a UI, but recommend the user cho
 
 ## 6 Anomaly Profiling
 Using DRY, we ll reuse Kubescapes anomaly profiling rather than implementing a new one. Raise PR and contribute if necessary. Local fork in this org exists for experimentation
+
+## 7 Flatten data structure in vector , not in post-proc
+We will remove all json arrays in the log-forwarding, not in any post-processing (currently python). Also: fields that are clearly not relevant for the analysis will be stripped in vector, to keep the database from overflowing
