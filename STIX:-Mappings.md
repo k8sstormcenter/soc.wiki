@@ -458,6 +458,49 @@ or
 }
 ```
 
+### Falco
+
+```
+{
+    "hostname": "gke-k8s-caas-0008-beta-user-pool-80b0e724-mfdk",
+    "interesting": {
+        "container.id": "7edade45f808",
+        "container.image.repository": "docker.io/timberio/vector",
+        "container.image.tag": "0.45.0-distroless-libc",
+        "container.name": "vector",
+        "evt.time": 1740589021885223155,
+        "evt.type": "connect",
+        "fd.l4proto": "tcp",
+        "fd.lport": 56764,
+        "fd.name": "10.1.1.118:56764->192.168.64.1:443",
+        "fd.rport": 443,
+        "fd.type": "ipv4",
+        "k8s.ns.name": "honey",
+        "k8s.pod.name": "vector-mkqph",
+        "proc.cmdline": "vector --config-dir /etc/vector/",
+        "proc.exepath": "/usr/bin/vector",
+        "proc.name": "vector",
+        "proc.pname": "containerd-shim",
+        "proc.tty": 0,
+        "user.loginuid": -1,
+        "user.name": "root",
+        "user.uid": 0
+    },
+    "md5_hash": "96e79218965eb72c92a549dd5a330112",
+    "priority": "Notice",
+    "rule": "Contact K8S API Server From Container",
+    "source": "syscall",
+    "tags": [
+        "T1565",
+        "container",
+        "k8s",
+        "maturity_stable",
+        "mitre_discovery",
+        "network"
+    ],
+    "timestamp": "2025-02-26T16:57:01.970416208Z"
+}
+```
 
 ### Mapping Table
 
