@@ -9,7 +9,10 @@ This is by no means a definitive choice
 What they contain (in the context of the k8sstormcenter): processes and sys_calls that (will be) specifically written to detect 1 (or more) of the 27 kubehound edges.
 They are deduplicated so the time-stamps must be either ignored or the `dedup` must be switched off.
 
-Example file:
+> [!NOTE]
+> It is preferred to remove json arrays during the log-forwarding, this is now done for tetragon and falco. kubescape doesnt need it
+
+Example files:
 NEW:
 ```
 {
