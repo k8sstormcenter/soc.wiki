@@ -10,6 +10,95 @@ What they contain (in the context of the k8sstormcenter): processes and sys_call
 They are deduplicated so the time-stamps must be either ignored or the `dedup` must be switched off.
 
 Example file:
+NEW:
+```
+{
+    "dedup": "87494d68cccea2a3fb81af1a1389746ckpro",
+    "kprobe0": {
+        "string_arg": "/usr/bin/gdb"
+    },
+    "kprobe1": "null",
+    "kprobe2": "null",
+    "kprobe3": "null",
+    "kprobe4": "null",
+    "md5_hash": "87494d68cccea2a3fb81af1a1389746c",
+    "node_name": "gke-k8s-caas-0008-beta-user-pool-80b0e724-ps8w",
+    "process_kprobe": {
+        "action": "KPROBE_ACTION_POST",
+        "function_name": "__x64_sys_execve",
+        "parent": {
+            "arguments": "-c \"gdb && sleep infinity\"",
+            "auid": 4294967295,
+            "binary": "/bin/sh",
+            "cwd": "/",
+            "docker": "47cdf19aef289114a7ee92d9cb0721c",
+            "exec_id": "Z2tlLWs4cy1jYWFzLTAwMDgtYmV0YS11c2VyLXBvb2wtODBiMGU3MjQtcHM4dzozODU2MzQ1MjkzODQ5NTo0NTQ1NzA=",
+            "flags": "execve rootcwd clone",
+            "in_init_tree": false,
+            "parent_exec_id": "Z2tlLWs4cy1jYWFzLTAwMDgtYmV0YS11c2VyLXBvb2wtODBiMGU3MjQtcHM4dzozODU2MjYyOTc1MDE3Nzo0NTQ1MjA=",
+            "pid": 454570,
+            "pod": {
+                "container": {
+                    "id": "containerd://47cdf19aef289114a7ee92d9cb0721cefbf363aeb815b3bb69be93b46fe02ffe",
+                    "image": {
+                        "id": "docker.io/andyneff/hello-world-gdb@sha256:e9ac79efe4818bacf7c4c6114f3f4f51839b5d1a53bfc98ae5bc4125d0020b4a",
+                        "name": "docker.io/andyneff/hello-world-gdb:latest"
+                    },
+                    "name": "kh-calibration-ptrace",
+                    "start_time": "2025-02-27T15:43:54Z"
+                },
+                "name": "kh-calibration-ptrace",
+                "namespace": "default",
+                "pod_labels": {
+                    "app": "kubehound-edge-test"
+                },
+                "workload": "kh-calibration-ptrace",
+                "workload_kind": "Pod"
+            },
+            "start_time": "2025-02-27T15:43:54.858638710Z",
+            "tid": 454570,
+            "uid": 0
+        },
+        "policy_name": "detect-ce-sys-ptrace",
+        "process": {
+            "arguments": "-c \"gdb && sleep infinity\"",
+            "auid": 4294967295,
+            "binary": "/bin/sh",
+            "cwd": "/",
+            "docker": "47cdf19aef289114a7ee92d9cb0721c",
+            "exec_id": "Z2tlLWs4cy1jYWFzLTAwMDgtYmV0YS11c2VyLXBvb2wtODBiMGU3MjQtcHM4dzozODU2MzQ1NDY4NzY1OTo0NTQ1ODQ=",
+            "flags": "execve",
+            "in_init_tree": false,
+            "parent_exec_id": "Z2tlLWs4cy1jYWFzLTAwMDgtYmV0YS11c2VyLXBvb2wtODBiMGU3MjQtcHM4dzozODU2MzQ1MjkzODQ5NTo0NTQ1NzA=",
+            "pid": 454584,
+            "pod": {
+                "container": {
+                    "id": "containerd://47cdf19aef289114a7ee92d9cb0721cefbf363aeb815b3bb69be93b46fe02ffe",
+                    "image": {
+                        "id": "docker.io/andyneff/hello-world-gdb@sha256:e9ac79efe4818bacf7c4c6114f3f4f51839b5d1a53bfc98ae5bc4125d0020b4a",
+                        "name": "docker.io/andyneff/hello-world-gdb:latest"
+                    },
+                    "name": "kh-calibration-ptrace",
+                    "start_time": "2025-02-27T15:43:54Z"
+                },
+                "name": "kh-calibration-ptrace",
+                "namespace": "default",
+                "pod_labels": {
+                    "app": "kubehound-edge-test"
+                },
+                "workload": "kh-calibration-ptrace",
+                "workload_kind": "Pod"
+            },
+            "refcnt": 1,
+            "start_time": "2025-02-27T15:43:54.860387644Z",
+            "tid": 454584,
+            "uid": 0
+        },
+        "return_action": "KPROBE_ACTION_POST"
+    },
+    "time": "2025-02-27T15:43:54.860545234Z"
+}
+```
 ```
 {
     "dedup": "10a668b4a25dbb6627d9adb4681e830ekpro",
