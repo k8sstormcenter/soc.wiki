@@ -1,6 +1,11 @@
 # Run the stormcenter remote in a devcontainer/codespace
 
 If you d like to try out the `kind` version of the storm center without local setup: this is for you!
+> [!NOTE]
+> If you are in a classroom or lecture, you might get different instructions
+> If you are a `member` of this organization, you dont need to `fork` the repo
+ 
+Start it by forking the repo and opening the `codespaces` on the main branch.
 
 <img width="409" alt="Screenshot 2025-03-06 at 11 23 17" src="https://github.com/user-attachments/assets/017398e6-50a0-43c2-8b0f-0fd2f979c20b" />
 
