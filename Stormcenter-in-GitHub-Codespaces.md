@@ -11,14 +11,25 @@ Start it by forking the repo and opening the `codespaces` on the main branch. Th
 
 
 ## Port forwarding using k9s
-We have put `k9s` as a UI into the workspace, and the most important thing to know is that `Escape` goes back, and otherwise the `vim` controls are a good starting point for guessing the syntax.
+We have put `k9s -A` as a UI into the workspace, and the most important thing to know is that `Escape` goes back, and otherwise the `vim` controls are a good starting point for guessing the syntax. 
+
 
 We recommend to port-forward the redis-ui, the stix-visualizer and the lightening-rod.
 First, go to `services` by 
-in k9s, you can press `shift-f` , navigate using the TAB key, and once the settings are good: press `enter`.
-<img width="884" alt="Screenshot 2025-03-06 at 11 43 10" src="https://github.com/user-attachments/assets/cc473952-dd5e-4dc6-97b4-8b7a149c89e0" />
-<img width="460" alt="Screenshot 2025-03-06 at 11 45 38" src="https://github.com/user-attachments/assets/28971edc-1571-4034-84a7-9b59bc8175d0" />
+```
+:services
+```
+![Screenshot 2025-03-06 at 13 07 26](https://github.com/user-attachments/assets/da967d41-292c-4ef0-b52c-21c6e17b04c7)
 
+
+Now, navigate with the arrow keys to the Redis-insight service
+![Screenshot 2025-03-06 at 13 09 01](https://github.com/user-attachments/assets/13632c4d-f824-4915-99cb-8f9973a78951)
+
+and can press `shift-f` , navigate using the TAB key, and once the settings are good: press `enter`.
+![Screenshot 2025-03-06 at 13 10 10](https://github.com/user-attachments/assets/6cd09205-7971-4c79-8dd6-d99c1b0b84bb)
+
+
+Follow the pop-up . Patience is advised 😺 
 
 ## Use the Redis-ui
 After accepting the EULA, in the connection-string use
