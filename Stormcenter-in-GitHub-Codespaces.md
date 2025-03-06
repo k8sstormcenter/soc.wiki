@@ -11,8 +11,10 @@ Start it by forking the repo and opening the `codespaces` on the main branch. Th
 
 
 ## Port forwarding using k9s
-You dont need to use k9s, but the workspace has it, so type k9s in your terminal for a kubernetes-UI.
-Then, we recommend to port-forward Redis, the stix-visualizer and the lightening-rod.
+We have put `k9s` as a UI into the workspace, and the most important thing to know is that `Escape` goes back, and otherwise the `vim` controls are a good starting point for guessing the syntax.
+
+We recommend to port-forward the redis-ui, the stix-visualizer and the lightening-rod.
+First, go to `services` by 
 in k9s, you can press `shift-f` , navigate using the TAB key, and once the settings are good: press `enter`.
 <img width="884" alt="Screenshot 2025-03-06 at 11 43 10" src="https://github.com/user-attachments/assets/cc473952-dd5e-4dc6-97b4-8b7a149c89e0" />
 <img width="460" alt="Screenshot 2025-03-06 at 11 45 38" src="https://github.com/user-attachments/assets/28971edc-1571-4034-84a7-9b59bc8175d0" />
