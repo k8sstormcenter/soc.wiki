@@ -19,3 +19,4 @@ After accepting the EULA, in the connection-string use
 redis://default@redis-headless.storm.svc.cluster.local:6379
 ```
 
+<img width="796" alt="Screenshot 2025-03-06 at 12 45 45" src="https://github.com/user-attachments/assets/426be1b4-ca77-4479-a7e7-7d8019828f7e" />
