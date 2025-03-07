@@ -550,7 +550,49 @@ or
 }
 ```
 
-### Falco
+## Falco
+
+```
+{
+    "hostname": "honeycluster-control-plane",
+    "interesting": {
+        "container.id": "a4c3f7a75697",
+        "container.image.repository": "docker.io/entlein/lightening",
+        "container.image.tag": "0.0.2",
+        "container.name": "lightening",
+        "evt.time": 1741366788790266854,
+        "evt.type": "connect",
+        "fd.l4proto": "tcp",
+        "fd.lport": 50720,
+        "fd.name": "10.244.0.89:50720->10.96.0.1:443",
+        "fd.rport": 443,
+        "fd.type": "ipv4",
+        "k8s.ns.name": "storm",
+        "k8s.pod.name": "lightening-7b9b7d79d7-pd7fb",
+        "proc.cmdline": "kubectl /usr/local/bin/kubectl kubectl get namespaces -o jsonpath={.items[*].metadata.name}",
+        "proc.exepath": "/mnt/rv/[rosetta]",
+        "proc.name": "kubectl",
+        "proc.pname": "check.sh",
+        "proc.tty": 0,
+        "user.loginuid": -1,
+        "user.name": "root",
+        "user.uid": 0
+    },
+    "md5_hash": "96e79218965eb72c92a549dd5a330112",
+    "priority": "Notice",
+    "rule": "Contact K8S API Server From Container",
+    "source": "syscall",
+    "tags": [
+        "T1565",
+        "container",
+        "k8s",
+        "maturity_stable",
+        "mitre_discovery",
+        "network"
+    ],
+    "timestamp": "2025-03-07T16:59:50.029019632Z"
+}
+```
 
 ```
 {
