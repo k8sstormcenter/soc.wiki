@@ -3,9 +3,17 @@
 If you d like to try out the `kind` version of the storm center without local setup: this is for you!
 > [!NOTE]
 > If you are in a classroom or lecture, you might get different instructions
-> If you are a `member` of this organization, you dont need to `fork` the repo
+> If you are a `member` of this organization, you `don't` need to `fork` the repo
  
-Start it by forking the repo and opening the `codespaces` on the main branch. Then, go do something fun for 10 minutes 🃏 
+Start by `Forking` the Repository:
+
+Click the "Fork" button at the top right of the repository page. This will create a copy of the repository under `your` GitHub account.
+
+Open a Codespace:
+
+Navigate to your forked repository. Click the "Code" button. Select the "Codespaces" tab. Click the "Create codespace on main" button (or the branch you want to work on).
+
+Then, go do something fun for 10 minutes 🃏 
 
 <img width="409" alt="Screenshot 2025-03-06 at 11 23 17" src="https://github.com/user-attachments/assets/017398e6-50a0-43c2-8b0f-0fd2f979c20b" />
 
