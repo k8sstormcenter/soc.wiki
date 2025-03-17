@@ -3,7 +3,9 @@ In the STIX schema, we have a few fields that work obviously well for Kubernetes
 
 This page is about mapping the following 4 Kubernetes sec-o11s-tools into one consistent STIX (2.1) schema: tetragon, kubescape, tracee and falco. Plus, we also have the audit-logs and "random" application logs.
 
-This is by no means a definitive choice
+This is by no means a definitive choice.
+Here is what this can look like in a three step attack (`ce-var-log`)
+<img width="1570" alt="Screenshot 2025-03-17 at 19 52 26" src="https://github.com/user-attachments/assets/93c4782a-e925-4de2-b66c-04e731d7b636" />
 
 ## Tetragon (kprobes)
 What they contain (in the context of the k8sstormcenter): processes and sys_calls that (will be) specifically written to detect 1 (or more) of the 27 kubehound edges.
